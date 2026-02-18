@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  width: 350px;
+  background: linear-gradient(135deg, #1f2937, #111827);
+  color: white;
+  padding: 20px;
+}
+
+.container {
+  backdrop-filter: blur(15px);
+}
+
+h1 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  text-align: center;
+  font-weight: 600;
+}
+
+textarea {
+  width: 100%;
+  height: 120px;
+  border-radius: 12px;
+  border: none;
+  padding: 12px;
+  resize: none;
+  outline: none;
+  font-size: 14px;
+  margin-bottom: 15px;
+  background: #1e293b;
+  color: white;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  background: #3b82f6;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #2563eb;
+  transform: translateY(-2px);
+}
+
+#resultCard {
+  margin-top: 15px;
+  padding: 15px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.hidden {
+  display: none;
+}
+
+#resultLabel {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.progress-container {
+  width: 100%;
+  height: 8px;
+  background: #374151;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+#confidenceBar {
+  height: 100%;
+  width: 0%;
+  border-radius: 10px;
+  transition: width 0.5s ease;
+}
+
+.safe {
+  color: #22c55e;
+}
+
+.spam {
+  color: #ef4444;
+}
+
+.safe-bar {
+  background: #22c55e;
+}
+
+.spam-bar {
+  background: #ef4444;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}

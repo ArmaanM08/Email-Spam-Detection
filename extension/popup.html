@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Spam Detector</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📧 Email Fraud Detection</h1>
+
+    <textarea id="emailText" placeholder="Paste email content here..."></textarea>
+
+    <button id="checkBtn">Analyze Email</button>
+
+    <div id="resultCard" class="hidden">
+      <div id="resultLabel"></div>
+      <div class="progress-container">
+        <div id="confidenceBar"></div>
+      </div>
+      <p id="confidenceText"></p>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
